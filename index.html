@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="jishnu – Frontend Developer from Tiruppur, Tamil Nadu, India.">
+  <title>jishnu | Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Loading animation -->
+  <div id="loader"><div class="spinner"></div></div>
+
+  <!-- Custom cursor (desktop only, enabled in script.js) -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Floating background elements -->
+  <div class="bg-blobs" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-inner">
+      <a href="#home" class="logo">A.</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#strengths">Strengths</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 1. HERO -->
+    <section id="home" class="hero">
+      <div class="hero-text reveal">
+        <span class="eyebrow">Tiruppur, Tamil Nadu, India</span>
+        <h1>Hello, I'm <span class="gradient-text">jishnu</span></h1>
+        <h2 class="typing"><span id="typed"></span><span class="caret">|</span></h2>
+        <p class="intro">I build modern, responsive, and user-friendly digital experiences. I enjoy turning creative ideas into functional web applications through clean code, innovative thinking, and continuous learning.</p>
+        <div class="btn-row">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="Jishnu_Resume.pdf" class="btn btn-ghost" download>Download Resume</a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
+        </div>
+      </div>
+
+      <!-- PROFILE PHOTO PLACEHOLDER: save your photo as profile.jpg -->
+      <div class="hero-photo reveal">
+        <div class="photo-frame">
+          <div class="photo-placeholder">
+            <svg class="ico ico-lg" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+            <span>Your photo here</span>
+            <small>profile.jpeg</small>
+          </div>
+          <img src="profile.jpeg" alt="jishnu" onerror="this.remove()">
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT -->
+    <section id="about" class="section">
+      <h2 class="section-title reveal"><span>About</span> Me</h2>
+      <div class="about-grid">
+        <div class="glass about-text reveal">
+          <p>I am a Frontend Developer based in Tiruppur, Tamil Nadu, India, with a genuine passion for building software from the user interface to the server. So far I have completed 2 projects, and I enjoy writing clean, maintainable code and designing experiences that are simple to use.</p>
+          <p>I communicate well in everyday work and enjoy collaborating in teams, where I can share ideas, support others, and take the lead when needed. I approach problems methodically and am always eager to keep learning and bring creativity into my work.</p>
+          <div class="stat"><strong class="gradient-text">2</strong><span>Completed projects</span></div>
+        </div>
+        <ul class="highlights">
+          <li class="glass reveal">Passion for frontend development</li>
+          <li class="glass reveal">Completed 2 projects</li>
+          <li class="glass reveal">Good everyday communication skills</li>
+          <li class="glass reveal">Leadership qualities</li>
+          <li class="glass reveal">Team collaboration</li>
+          <li class="glass reveal">Problem-solving mindset</li>
+          <li class="glass reveal">Continuous learning and creativity</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. TECHNICAL SKILLS (animated bars, no percentages) -->
+    <section id="skills" class="section">
+      <h2 class="section-title reveal"><span>Technical</span> Skills</h2>
+      <div class="skills-grid">
+        <article class="glass skill reveal"><div class="skill-icon txt">H5</div><h3>HTML5</h3><div class="bar"></div></article>
+        <article class="glass skill reveal"><div class="skill-icon txt">C3</div><h3>CSS3</h3><div class="bar"></div></article>
+        <article class="glass skill reveal"><div class="skill-icon txt">JS</div><h3>JavaScript</h3><div class="bar"></div></article>
+        <article class="glass skill reveal"><div class="skill-icon"><svg class="ico" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><h3>Frontend Development</h3><div class="bar"></div></article>
+        <article class="glass skill reveal"><div class="skill-icon"><svg class="ico" viewBox="0 0 24 24"><line x1="6" y1="3" x2="6" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg></div><h3>Git &amp; GitHub</h3><div class="bar"></div></article>
+        <article class="glass skill reveal"><div class="skill-icon"><svg class="ico" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div><h3>Responsive Web Design</h3><div class="bar"></div></article>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS (exactly 3). Edit the title, description, technologies and links in each block. -->
+    <section id="projects" class="section">
+      <h2 class="section-title reveal"><span>Featured</span> Projects</h2>
+      <div class="projects-grid">
+
+        <article class="glass project reveal">
+          <div class="project-thumb"><span>Preview image</span><img src="assets/project-1.jpg" alt="Project 1 preview" onerror="this.remove()"></div>
+          <div class="project-body">
+            <h3>Project Title 1</h3>
+            <p>A short description of this project: what it does, who it is for, and the problem it solves.</p>
+            <ul class="tech"><li>Technology 1</li><li>Technology 2</li><li>Technology 3</li></ul>
+            <div class="project-links">
+              <a href="#" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Live Demo</a>
+              <a href="#" class="btn btn-ghost btn-sm" target="_blank" rel="noopener">GitHub Repository</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="glass project reveal">
+          <div class="project-thumb"><span>Preview image</span><img src="assets/project-2.jpg" alt="Project 2 preview" onerror="this.remove()"></div>
+          <div class="project-body">
+            <h3>Project Title 2</h3>
+            <p>A short description of this project: what it does, who it is for, and the problem it solves.</p>
+            <ul class="tech"><li>Technology 1</li><li>Technology 2</li><li>Technology 3</li></ul>
+            <div class="project-links">
+              <a href="#" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Live Demo</a>
+              <a href="#" class="btn btn-ghost btn-sm" target="_blank" rel="noopener">GitHub Repository</a>
+            </div>
+          </div>
+        </article>
+
+        
+      </div>
+    </section>
+
+    <!-- 5. STRENGTHS -->
+    <section id="strengths" class="section">
+      <h2 class="section-title reveal"><span>My</span> Strengths</h2>
+      <div class="strengths-grid">
+        <article class="glass strength reveal"><div class="skill-icon"><svg class="ico" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3>Communication Skills</h3><p>Explaining ideas clearly and listening well, whether with teammates, clients or users.</p></article>
+        <article class="glass strength reveal"><div class="skill-icon"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5 17 22l-5-3-5 3 1.5-8.5"/></svg></div><h3>Leadership Qualities</h3><p>Taking initiative and helping a team stay focused on shared goals.</p></article>
+        <article class="glass strength reveal"><div class="skill-icon"><svg class="ico" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>Teamwork</h3><p>Collaborating openly, sharing knowledge and supporting others to get good work done together.</p></article>
+        <article class="glass strength reveal"><div class="skill-icon"><svg class="ico" viewBox="0 0 24 24"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></div><h3>Creative Thinking</h3><p>Bringing fresh ideas to problems and turning them into practical, user-friendly designs.</p></article>
+        <article class="glass strength reveal"><div class="skill-icon"><svg class="ico" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div><h3>Problem Solving</h3><p>Breaking complex challenges into clear steps and finding workable solutions.</p></article>
+        <article class="glass strength reveal"><div class="skill-icon"><svg class="ico" viewBox="0 0 24 24"><path d="M23 4v6h-6M1 20v-6h6"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg></div><h3>Adaptability</h3><p>Learning new tools quickly and adjusting as requirements and technologies change.</p></article>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT -->
+    <section id="contact" class="section">
+      <h2 class="section-title reveal"><span>Get</span> In Touch</h2>
+      <div class="contact-grid">
+        <form class="glass contact-form reveal" id="contactForm" novalidate>
+          <label>Name<input type="text" name="name" placeholder="Your name" required></label>
+          <label>Email<input type="email" name="email" placeholder="you@example.com" required></label>
+          <label>Message<textarea name="message" rows="5" placeholder="Tell me about your project or idea" required></textarea></label>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+
+        <div class="glass contact-info reveal">
+          <a href="#" data-link="email"><svg class="ico" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><span id="emailText">your.email@example.com</span></a>
+          <a href="#" data-link="linkedin"><svg class="ico" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg><span>LinkedIn</span></a>
+          <a href="#" data-link="github"><svg class="ico" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg><span>GitHub</span></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 7. FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>Designed with creativity by jishnu</p>
+      <nav class="footer-links">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="socials">
+        <a href="#" data-link="email" aria-label="Email"><svg class="ico" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></a>
+        <a href="#" data-link="linkedin" aria-label="LinkedIn"><svg class="ico" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+        <a href="#" data-link="github" aria-label="GitHub"><svg class="ico" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+      </div>
+      <small>&copy; <span id="year"></span> jishnu. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="to-top" id="toTop" aria-label="Back to top"><svg class="ico" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
